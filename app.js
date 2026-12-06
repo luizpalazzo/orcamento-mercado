@@ -2,7 +2,7 @@ const steps = [
   {
     kicker: 'Passo 1',
     title: 'Entrar no mercado',
-    description: 'O cliente abre o aplicativo e escolhe a loja — ou escaneia um código na entrada. A partir daí, os preços exibidos são os daquele mercado.'
+    description: 'O consumidor escaneia o QR Code do cartaz na entrada da loja. O sistema abre no navegador do celular já com os preços daquele mercado.'
   },
   {
     kicker: 'Passo 2',
@@ -22,7 +22,7 @@ const steps = [
   {
     kicker: 'Passo 5',
     title: 'Apresentar o comprovante e sair',
-    description: 'Depois da confirmação, o aplicativo gera um comprovante digital. A equipe pode fazer uma conferência rápida antes da saída.'
+    description: 'Depois da confirmação, o sistema gera um comprovante digital. A equipe pode fazer uma conferência rápida antes da saída.'
   }
 ];
 
