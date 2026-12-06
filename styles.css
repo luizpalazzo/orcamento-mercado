@@ -1990,3 +1990,5 @@ h3 {
     transform: none;
   }
 }
+
+.faq-list{display:grid;gap:12px}.faq-item{border:1px solid var(--line);border-radius:18px;background:rgba(255,253,247,.88);box-shadow:0 10px 28px rgba(8,34,28,.08);overflow:hidden}.faq-item summary{cursor:pointer;padding:18px 20px;font-weight:850;list-style:none}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary::after{content:"+";float:right;color:var(--mint-dark)}.faq-item[open] summary::after{content:"−"}.faq-item p{margin:0;padding:0 20px 18px;color:var(--muted)}.partner-card{border-color:rgba(113,199,236,.35)}.partner-card li::before{background:var(--blue)}
