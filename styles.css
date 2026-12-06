@@ -1523,6 +1523,102 @@ h3 {
   white-space: nowrap;
 }
 
+
+/* Responsabilidades e limites */
+.responsibility-section {
+  background: linear-gradient(180deg, rgba(255,253,247,0.35), rgba(237,246,241,0.72));
+}
+
+.responsibility-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.responsibility-card {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(22px, 5vw, 30px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background: rgba(255, 253, 247, 0.86);
+  box-shadow: var(--shadow-soft);
+}
+
+.responsibility-card h3 {
+  margin-bottom: 14px;
+  font-size: clamp(1.35rem, 4vw, 1.85rem);
+}
+
+.responsibility-card ul,
+.limits-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.responsibility-card li,
+.limits-list li {
+  position: relative;
+  padding-left: 22px;
+  color: var(--muted);
+}
+
+.responsibility-card li::before,
+.limits-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.58em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--mint-dark);
+}
+
+.solution-card {
+  border-color: rgba(18, 169, 104, 0.22);
+}
+
+.merchant-card {
+  border-color: rgba(255, 179, 92, 0.34);
+}
+
+.merchant-card li::before {
+  background: var(--orange);
+}
+
+.limits-panel {
+  display: grid;
+  gap: 18px;
+  margin-top: 22px;
+  padding: clamp(22px, 5vw, 30px);
+  border: 1px solid rgba(255, 179, 92, 0.34);
+  border-radius: var(--radius-xl);
+  background: linear-gradient(145deg, rgba(255,249,232,0.96), rgba(255,253,247,0.9));
+  box-shadow: var(--shadow-soft);
+}
+
+.limits-panel h3 {
+  margin-bottom: 14px;
+  font-size: clamp(1.3rem, 4vw, 1.8rem);
+}
+
+.limits-list li::before {
+  background: var(--orange);
+}
+
+@media (min-width: 760px) {
+  .responsibility-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .limits-panel {
+    grid-template-columns: auto 1fr;
+  }
+}
+
 .detail-grid {
   display: grid;
   gap: 16px;
